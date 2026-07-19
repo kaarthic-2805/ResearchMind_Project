@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+pymupdf
+chromadb
+sentence-transformers
+crewai
+litellm
+langchain
+langchain-community
+langchain-groq
+python-dotenv
+pydantic
+pypdf
+multipart
+python-multipart
+requests

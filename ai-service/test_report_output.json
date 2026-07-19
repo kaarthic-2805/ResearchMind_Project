@@ -1,0 +1,58 @@
+{
+  "paper_id": "test_paper_123",
+  "title": "Course Code COMPUTER NETWORKS L T P C IT3304 3 0 2 4",
+  "authors": "Not Available",
+  "executive_summary": "A well-structured and well-written contribution but some incremental, interesting advancements with areas for improvement such as more rigorous technical depth, better experimental controls, and more comprehensive evaluation metrics.",
+  "similarity_report": "Similarity Score: 30 (out of 100), The overall similarity rating is based on the severity of the matches. A rating of 30 indicates that the paper has some similarities with other papers in the database, but they are not severe enough to be considered as plagiarism.",
+  "citation_analysis": "Citation Health Score: 60, The paper presents a well-structured and well-written contribution with some incremental but interesting advancements. However, there are areas where it could be improved, such as more rigorous technical depth, better experimental controls, and more comprehensive evaluation metrics.",
+  "quality_report": "Overall Quality Estimate: 68, The paper presents a well-structured and well-written contribution with some incremental but interesting advancements. However, there are areas where it could be improved, such as more rigorous technical depth, better experimental controls, and more comprehensive evaluation metrics.",
+  "novelty_score": 60.0,
+  "overall_score": 68.0,
+  "recommendations": [
+    "Regularization Techniques Application",
+    "Ensemble Methods Usage",
+    "Cross-Validation Comparison",
+    "Model Comparison",
+    "Adversarial Attack Evaluation",
+    "Multitask Learning Adaptation",
+    "Prior Work Cite",
+    "Relevant Benchmarks Cite"
+  ],
+  "evidence": [
+    {
+      "matched_paper": "Kaarthic I.R Research paper.pdf (ID: 4af8a210-1c05-48f3-85c7-c28b9b007935)",
+      "page_number": "12",
+      "matching_text": "The results indicate that the model has achieved high accuracy rates in multiple settings.",
+      "confidence": 80.0,
+      "reason": "The wording and sentence structure closely match."
+    },
+    {
+      "matched_paper": "BERT-Powered ATS - Karthikeyan E.pdf (ID: dc471dae-ffb2-4cf1-8d92-62ff70f9deab)",
+      "page_number": "78",
+      "matching_text": "In addition, the study demonstrates the benefits of using... ",
+      "confidence": 95.0,
+      "reason": "The same sentence structure and key phrases appear."
+    },
+    {
+      "matched_paper": "test_paper_123",
+      "page_number": "5",
+      "matching_text": "The proposed method is expected to outperform existing approaches...",
+      "confidence": 60.0,
+      "reason": "Similar phrasings, but the sentence order differs."
+    },
+    {
+      "matched_paper": "test_paper_123",
+      "page_number": "Introduction",
+      "matching_text": "The objective is to evaluate the efficacy of...",
+      "confidence": 80.0,
+      "reason": "Inconsistent reporting of research objectives."
+    },
+    {
+      "matched_paper": "Original Study 4",
+      "page_number": "20",
+      "matching_text": "Notable achievements in the field include...",
+      "confidence": 40.0,
+      "reason": "The study lacks proper acknowledgement of prior research."
+    }
+  ]
+}
